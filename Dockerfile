@@ -7,7 +7,7 @@ FROM alpine:3.25.1 AS builder
 # renovate: datasource=github-tags depName=latchset/jose
 ARG JOSE_COMMIT_SHA=v16
 # renovate: datasource=github-tags depName=latchset/tang
-ARG TANG_COMMIT_SHA=v16
+ARG TANG_COMMIT_SHA=v17
 
 RUN apk add --no-cache --update \
     bash \
